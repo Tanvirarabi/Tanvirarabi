@@ -139,35 +139,7 @@ Software engineer focused on **AI/ML backend development** and scalable REST API
 
 ---
 
-## 🐍 Contribution Snake
 
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Tanvirarabi/Tanvirarabi/output/github-snake-dark.svg?v=1" alt="Contribution snake animation" />
-
-</div>
-
----
-
-## 🏆 Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=Tanvirarabi&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&column=7" alt="GitHub trophies" />
-
-</div>
-
----
-
-## 🐍 Contribution Snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Tanvirarabi/Tanvirarabi/output/github-snake-dark.svg" alt="Contribution snake animation" />
-
-</div>
-
----
 
 ## 🤝 Let's Talk About
 
