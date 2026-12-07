@@ -1,6 +1,42 @@
 <div align="center">
 
-<img src="assets/banner.svg?v=1" width="100%" alt="Md Tanvir Arabi - Software Engineer, Backend & AI/ML" />
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-label="Md Tanvir Arabi Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="55%" stop-color="#1a1b26" />
+      <stop offset="100%" stop-color="#111827" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#818cf8" />
+      <stop offset="100%" stop-color="#34d399" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="240" rx="16" fill="url(#bgGrad)" />
+  <rect x="1.5" y="1.5" width="1197" height="237" rx="15" fill="none" stroke="#334155" stroke-width="1.5" />
+  <rect x="0" y="0" width="1200" height="5" rx="2" fill="url(#accentGrad)" />
+
+  <circle cx="1060" cy="50" r="110" fill="#38bdf8" opacity="0.06" />
+  <circle cx="1130" cy="190" r="140" fill="#818cf8" opacity="0.07" />
+
+  <text x="56" y="96" fill="#f8fafc" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="42" font-weight="700" letter-spacing="-0.5">
+    Md Tanvir Arabi
+  </text>
+
+  <text x="56" y="138" fill="#38bdf8" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="600">
+    Software Engineer · Backend, AI/ML &amp; ERP Systems
+  </text>
+
+  <text x="56" y="178" fill="#94a3b8" font-family="Consolas, Monaco, Courier New, monospace" font-size="16">
+    Python · Django &amp; DRF · ASP.NET Core · TensorFlow · React · IoT
+  </text>
+
+  <rect x="56" y="198" width="190" height="4" rx="2" fill="url(#accentGrad)" />
+</svg>
+
+<br/>
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Building+AI%2FML+backends+for+IoT+%26+Manufacturing;Designing+scalable+REST+APIs;Deploying+ML+models+to+production;Developing+ERP+modules+with+Django+%2B+React" alt="Typing animation" />
@@ -144,6 +180,28 @@ Software engineer focused on **AI/ML backend development** and scalable REST API
 
 *Always interested in discussing AI/ML engineering, ERP, SaaS, backend architecture, and cool projects. Feel free to reach out!*
 
-<img src="assets/footer.svg?v=1" width="100%" alt="Footer" />
+<br/>
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="110" viewBox="0 0 1200 110" role="img" aria-label="Footer Wave">
+  <defs>
+    <linearGradient id="waveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1e293b" />
+      <stop offset="50%" stop-color="#1e1b4b" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <linearGradient id="topLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34d399" />
+      <stop offset="50%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#818cf8" />
+    </linearGradient>
+  </defs>
+
+  <path d="M0,32 C300,82 900,-12 1200,38 L1200,110 L0,110 Z" fill="url(#waveGrad)" />
+  <path d="M0,32 C300,82 900,-12 1200,38" fill="none" stroke="url(#topLine)" stroke-width="3" />
+
+  <text x="600" y="76" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="500">
+    Built with curiosity · Dhaka, Bangladesh
+  </text>
+</svg>
 
 </div>
