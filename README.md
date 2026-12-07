@@ -127,7 +127,7 @@ Software engineer focused on **AI/ML backend development** and scalable REST API
 
 ---
 
-## 🤝 Let's Talk About
+##  Let's Talk About
 
 - 🏗️ Building scalable backend systems
 - 🧾 Developing ERP modules
