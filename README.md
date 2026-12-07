@@ -129,14 +129,21 @@ Software engineer focused on **AI/ML backend development** and scalable REST API
 
 ## 📊 GitHub Stats
 
-<div align="center">
+## 📊 GitHub Stats
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Tanvirarabi&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tanvirarabi&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+<div align="center">
 
 <img src="https://streak-stats.demolab.com/?user=Tanvirarabi&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Tanvirarabi&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution activity graph" />
+</div>
+
+---
+
+## 🐍 Contribution Snake
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Tanvirarabi/Tanvirarabi/output/github-snake-dark.svg?v=1" alt="Contribution snake animation" />
 
 </div>
 
