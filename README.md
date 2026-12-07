@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="Md Tanvir Arabi - Software Engineer, Backend & AI/ML" />
+<img src="assets/banner.svg?v=1" width="100%" alt="Md Tanvir Arabi - Software Engineer, Backend & AI/ML" />
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Building+AI%2FML+backends+for+IoT+%26+Manufacturing;Designing+scalable+REST+APIs;Deploying+ML+models+to+production;Developing+ERP+modules+with+Django+%2B+React" alt="Typing animation" />
@@ -26,7 +26,7 @@ Software engineer focused on **AI/ML backend development** and scalable REST API
 
 | | |
 |---|---|
-| 💼 **Role** | Software Engineer-I, AI & ML Backend |
+| 💼 **Role** | Software Engineer, AI & ML Backend |
 | 🎓 **Education** | BSc Computer Science, American International University-Bangladesh (2022–2026) |
 | 🔍 **Focus** | ML deployment · Backend systems · REST APIs · IoT integration · ERP |
 | 📧 **Contact** | [tanvirarabi8@gmail.com](mailto:tanvirarabi8@gmail.com) |
@@ -68,7 +68,7 @@ Software engineer focused on **AI/ML backend development** and scalable REST API
 ## 💼 Experience
 
 ### Software Engineer, AI & ML Backend
-**Datasoft Manufacturing & Assembly Inc. Ltd.** · *February 2026 – Present*
+**Datasoft Manufacturing & Assembly Inc. Ltd.** · *May 2026 – Present*
 
 - 🤖 Building AI/ML backend solutions for IoT and manufacturing systems
 - 🔌 Designing REST APIs with Django REST Framework and ASP.NET Core
@@ -120,14 +120,13 @@ Software engineer focused on **AI/ML backend development** and scalable REST API
 
 <div align="center">
 
-<!-- Requires the workflow in .github/workflows/snake.yml (see setup notes) -->
 <img src="https://raw.githubusercontent.com/Tanvirarabi/Tanvirarabi/output/github-snake-dark.svg" alt="Contribution snake animation" />
 
 </div>
 
 ---
 
-##  Let's Talk About
+## 🤝 Let's Talk About
 
 - 🏗️ Building scalable backend systems
 - 🧾 Developing ERP modules
@@ -145,6 +144,6 @@ Software engineer focused on **AI/ML backend development** and scalable REST API
 
 *Always interested in discussing AI/ML engineering, ERP, SaaS, backend architecture, and cool projects. Feel free to reach out!*
 
-<img src="assets/footer.svg" width="100%" alt="Footer" />
+<img src="assets/footer.svg?v=1" width="100%" alt="Footer" />
 
 </div>
