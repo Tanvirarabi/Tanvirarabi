@@ -58,7 +58,7 @@
 
 ## 👨‍💻 About Me
 
-Software engineer focused on **AI/ML backend development** and scalable REST APIs. Currently at **Datasoft Manufacturing & Assembly Inc. Ltd.**, building intelligent IoT systems and machine learning solutions.
+Software engineer focused on **AI/ML backend development** and scalable REST APIs. Currently at **Datasoft Manufacturing & Assembly Inc. Ltd.**, building intelligent IoT systems and Integrate Machine learning solutions.
 
 | | |
 |---|---|
