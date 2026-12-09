@@ -103,7 +103,7 @@ Software engineer focused on **AI/ML backend development** and scalable REST API
 
 ## 💼 Experience
 
-### Software Engineer, AI & ML Backend
+### Software Engineer L1, AI & ML Backend
 **Datasoft Manufacturing & Assembly Inc. Ltd.** · *May 2026 – Present*
 
 - 🤖 Building AI/ML backend solutions for IoT and manufacturing systems
