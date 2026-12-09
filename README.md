@@ -108,7 +108,7 @@ Software engineer focused on **AI/ML backend development** and scalable REST API
 
 - 🤖 Building AI/ML backend solutions for IoT and manufacturing systems
 - 🔌 Designing REST APIs with Django REST Framework and ASP.NET Core
-- 🧠 Deploying machine learning models with TensorFlow
+- 🧠 Deploying machine learning & deep learning models with TensorFlow
 - 📡 IoT device integration and real-time data processing
 - 🗄️ Database optimization across PostgreSQL, MySQL, and SQL Server
 
