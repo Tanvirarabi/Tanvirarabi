@@ -63,7 +63,7 @@ Software engineer focused on **AI/ML backend development** and scalable REST API
 | | |
 |---|---|
 | 💼 **Role** | Software Engineer, AI & ML Backend |
-| 🎓 **Education** | BSc Computer Science, American International University-Bangladesh (2022–2026) |
+| 🎓 **Education** | BSc Computer Science & Engineering , American International University-Bangladesh (2022–2026) |
 | 🔍 **Focus** | ML deployment · Backend systems · REST APIs · IoT integration · ERP |
 | 📧 **Contact** | [tanvirarabi8@gmail.com](mailto:tanvirarabi8@gmail.com) |
 
