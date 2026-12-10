@@ -127,7 +127,7 @@ Software engineer focused on **AI/ML backend development** and scalable REST API
 
 ---
 
-## 📊 GitHub Stats
+
 
 ## 📊 GitHub Stats
 
