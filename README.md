@@ -26,7 +26,7 @@
   </text>
 
   <text x="56" y="138" fill="#38bdf8" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="600">
-    Software Engineer · Backend, AI/ML &amp; ERP Systems
+    Software Engineer · Backend, AI/ML &amp; ERP Systems . SaaS
   </text>
 
   <text x="56" y="178" fill="#94a3b8" font-family="Consolas, Monaco, Courier New, monospace" font-size="16">
