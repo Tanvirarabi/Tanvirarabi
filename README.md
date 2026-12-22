@@ -179,7 +179,7 @@ Software engineer focused on **AI/ML backend development** and scalable REST API
   <path d="M0,32 C300,82 900,-12 1200,38" fill="none" stroke="url(#topLine)" stroke-width="3" />
 
   <text x="600" y="76" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="500">
-    Built with curiosity · Dhaka, Bangladesh
+    Built with curiosity · Dhaka, Bangladesh!
   </text>
 </svg>
 
